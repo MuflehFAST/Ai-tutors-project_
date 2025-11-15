@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Tutors</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="container">
+
+        <header id="header">
+            <img src="assets/logo.svg" alt="AI Tutors Logo" id="logo">
+            <h1>AI Tutors</h1>
+            <p class="subtitle">Smart. Simple. Helpful.</p>
+        </header>
+
+        <div id="main">
+
+            <aside id="sidebar">
+                <h2>Navigation</h2>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#join">Join Program</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <h2>Subjects</h2>
+                <ul>
+                    <li><a href="#">Math Help</a></li>
+                    <li><a href="#">Science Help</a></li>
+                    <li><a href="#">English Help</a></li>
+                </ul>
+
+                <!-- CSS-ONLY TOGGLE SWITCH -->
+                <div class="toggle-box">
+                    <label for="darkmode">Dark Mode</label>
+                    <input type="checkbox" id="darkmode">
+                    <div class="switch"></div>
+                </div>
+
+            </aside>
+
+            <section id="content">
+
+                <!-- POST 1 -->
+                <article class="post">
+                    <h3>
+                        <span class="date">2025:</span>
+                        Welcome to AI Tutors
+                    </h3>
+                    <p>
+                        AI Tutors connects students with AI-powered learning help that is easy, friendly,
+                        and available anytime. Our tutors support homework, concepts, explanations, and revision.
+                    </p>
+
+                    <!-- HOVER REVEAL CARD (INTERACTION #2) -->
+                    <div class="hover-card">
+                        Hover to reveal tip
+                        <div class="hover-info">AI Tutors work 24/7 — no waiting time.</div>
+                    </div>
+
+                    <img src="assets/ai.png" alt="AI illustration" class="post-img">
+                </article>
+
+                <!-- POST 2 -->
+                <article class="post" id="join">
+                    <h3>
+                        <span class="date">Join:</span>
+                        Beta Program
+                    </h3>
+
+                    <p>Fill the form below to join our early access list.</p>
+
+                    <!-- CSS-ONLY ACCORDION (INTERACTION #3) -->
+                    <div class="accordion">
+                        <input type="checkbox" id="acc1">
+                        <label for="acc1" class="acc-label">Why join the beta?</label>
+                        <div class="acc-content">
+                            You get early access, updates, and direct influence on features.
+                        </div>
+                    </div>
+
+                    <form>
+
+                        <label>Name:</label>
+                        <input type="text" placeholder="Your name" required>
+
+                        <label>Email:</label>
+                        <input type="email" placeholder="Your email" required>
+
+                        <label>Choose Interests:</label>
+                        <div class="checkboxes">
+                            <label><input type="checkbox"> Math</label>
+                            <label><input type="checkbox"> Science</label>
+                            <label><input type="checkbox"> English</label>
+                        </div>
+
+                        <label>Choose Plan:</label>
+                        <div class="radios">
+                            <label><input type="radio" name="plan"> Free</label>
+                            <label><input type="radio" name="plan"> Premium</label>
+                        </div>
+
+                        <label>Experience Level:</label>
+                        <select>
+                            <option>Beginner</option>
+                            <option>Intermediate</option>
+                            <option>Advanced</option>
+                        </select>
+
+                        <label>Feedback:</label>
+                        <textarea placeholder="Your feedback..."></textarea>
+
+                        <button type="submit" class="btn">Submit</button>
+                    </form>
+                </article>
+            </section>
+        </div>
+    </div>
+</body>
+
+</html>
